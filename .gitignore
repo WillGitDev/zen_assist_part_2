@@ -50,3 +50,4 @@ yarn-error.log*
 Thumbs.db
 CLAUDE.md
 SUIVIE_MISSION_2.md
+!.env.example

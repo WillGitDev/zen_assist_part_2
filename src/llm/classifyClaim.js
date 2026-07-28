@@ -16,13 +16,13 @@ export async function classifyClaim(claim){
     _ Debt collection: Being contacted by a debt collection agency about a debt.
     _ Money transfer, virtual currency, or money service: Issues related to a money transfer, virtual currency, or a payment service.
     _ Mortgage: Issues related to a home loan.
-    _ Other financial service: Any other financial service not covered by the categories above.
+    _ Other financial services: Any other financial service not covered by the categories above.
     _ Payday loan, title loan, or personal loan: Issues related to a payday loan, a title loan, or a short-term personal loan.
     _ Student loan: Issues related to a student loan.
     _ Vehicle loan or lease: Issues related to a vehicle loan or lease.
     # ANSWER FORMAT :
     Tu répondras uniquement avec la catégorie parmi celles listées ci-dessus, sans aucune explication.
-    Le format doit respecter ce json : {{"category": "..."}}`
+    Le format doit respecter ce json : {"category": "..."}`
 
     const message = await client.messages.create({
         max_tokens: 50,

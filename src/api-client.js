@@ -41,7 +41,17 @@ export async function autoTagClaim(claimId, content) {
   });
 
   if (!response.ok) {
-    throw new Error('Failed to classify content');
+    let message = 'Erreur lors de la classification';
+
+    try{
+      const erreur = await response.json();
+      if(erreur.message){
+        message = erreur.message;
+      }
+    }catch{
+      // le corps n'est pas du JSON donc on garde le message par défaut.
+    }
+    throw new Error(message);
   }
   return response.json();
 }
